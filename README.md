@@ -85,4 +85,4 @@ O caderno reúne **24 fontes** (1 documento Markdown estruturado e 23 URLs), sel
 
 ## 🔗 Link do Notebook Compartilhado
 
-- **Gemini Notebook:** `[INSIRA AQUI O LINK DO NOTEBOOK COMPARTILHADO]`
+- **Gemini Notebook:** https://notebook.google.com/notebook/aec3d176-5cb2-4c4d-84b5-ec220563635e
